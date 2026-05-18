@@ -1,0 +1,40 @@
+.cart-page {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.cart-list {
+  display: grid;
+  gap: 14px;
+}
+
+.cart-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+}
+
+.cart-controls {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.empty-cart {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}

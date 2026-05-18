@@ -1,0 +1,28 @@
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.green {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.red {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.orange {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.blue {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
